@@ -1,0 +1,186 @@
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\SPC Phamacy.dll.config
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\SPC Phamacy.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\SPC Phamacy.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csc.exe
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csc.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csc.rsp
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csi.exe
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csi.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csi.rsp
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.AppContext.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Console.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.Compression.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Net.Http.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.ValueTuple.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\vbc.exe
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\vbc.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\vbc.rsp
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\VBCSCompiler.exe
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\BouncyCastle.Cryptography.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Business.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Google.Protobuf.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.Streams.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Hash.xxHash.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\MySql.Data.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Buffers.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Configuration.ConfigurationManager.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.IO.Pipelines.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Memory.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Numerics.Vectors.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\ZstdSharp.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Business.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\BouncyCastle.Cryptography.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Google.Protobuf.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Google.Protobuf.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.Streams.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Hash.xxHash.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\MySql.Data.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Buffers.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Configuration.ConfigurationManager.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.IO.Pipelines.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Memory.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Numerics.Vectors.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.csproj.AssemblyReference.cache
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.csproj.CoreCompileInputs.cache
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Pham.C7C0342F.Up2Date
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\SPC Phamacy.dll.config
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\SPC Phamacy.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\SPC Phamacy.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csc.exe
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csc.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csc.rsp
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csi.exe
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csi.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\csi.rsp
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.AppContext.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Console.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.Compression.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Net.Http.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.ValueTuple.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\vbc.exe
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\vbc.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\vbc.rsp
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\VBCSCompiler.exe
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\BouncyCastle.Cryptography.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Business.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Google.Protobuf.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.Streams.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Hash.xxHash.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\MySql.Data.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Buffers.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Configuration.ConfigurationManager.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.IO.Pipelines.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Memory.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Numerics.Vectors.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\ZstdSharp.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Business.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\BouncyCastle.Cryptography.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Google.Protobuf.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Google.Protobuf.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Compression.LZ4.Streams.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\K4os.Hash.xxHash.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\MySql.Data.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Buffers.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Configuration.ConfigurationManager.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.IO.Pipelines.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Memory.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Numerics.Vectors.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.csproj.AssemblyReference.cache
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.csproj.CoreCompileInputs.cache
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Pham.C7C0342F.Up2Date
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.dll
+C:\Users\rosha\Desktop\Sem 4\SOC Assignment\SPCNEW\SPC Phamacy\SPC Phamacy\obj\Debug\SPC Phamacy.pdb

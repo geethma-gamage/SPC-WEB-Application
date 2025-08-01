@@ -1,0 +1,9 @@
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\bin\Debug\Business.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\bin\Debug\Business.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\bin\Debug\DA.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\bin\Debug\DA.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\obj\Debug\Business.csproj.AssemblyReference.cache
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\obj\Debug\Business.csproj.CoreCompileInputs.cache
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\obj\Debug\Business.csproj.Up2Date
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\obj\Debug\Business.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\Business\obj\Debug\Business.pdb

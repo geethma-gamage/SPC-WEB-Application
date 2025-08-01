@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|c:\\users\\rosha\\desktop\\spcnew\\spc phamacy\\spc phamacy\\pharmacistlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|solutionrelative:spc phamacy\\pharmacistlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|c:\\users\\rosha\\desktop\\spcnew\\spc phamacy\\spc phamacy\\loginform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|solutionrelative:spc phamacy\\loginform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|c:\\users\\rosha\\desktop\\spcnew\\spc phamacy\\spc phamacy\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|solutionrelative:spc phamacy\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\spc phamacy\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|solutionrelative:spc phamacy\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|c:\\users\\rosha\\desktop\\spcnew\\spc phamacy\\spc phamacy\\pharmacistdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|solutionrelative:spc phamacy\\pharmacistdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|c:\\users\\rosha\\desktop\\spcnew\\spc phamacy\\spc phamacy\\pharmacist management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{45E562F0-7AC2-49D0-8AF1-B5DF9FC916E0}|SPC Phamacy\\SPC Phamacy.csproj|solutionrelative:spc phamacy\\pharmacist management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "SPC Phamacy\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\WebForm1.aspx",
+              "RelativeToolTip": "SPC Phamacy\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-22T03:44:41.599Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.aspx",
+              "DocumentMoniker": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\LoginForm.aspx",
+              "RelativeDocumentMoniker": "SPC Phamacy\\LoginForm.aspx",
+              "ToolTip": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\LoginForm.aspx",
+              "RelativeToolTip": "SPC Phamacy\\LoginForm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-23T13:39:41.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\Login.aspx",
+              "RelativeDocumentMoniker": "SPC Phamacy\\Login.aspx",
+              "ToolTip": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\Login.aspx",
+              "RelativeToolTip": "SPC Phamacy\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-23T13:38:06.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PharmacistLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\PharmacistLogin.aspx",
+              "RelativeDocumentMoniker": "SPC Phamacy\\PharmacistLogin.aspx",
+              "ToolTip": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\PharmacistLogin.aspx",
+              "RelativeToolTip": "SPC Phamacy\\PharmacistLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-23T13:37:54.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PharmacistDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\PharmacistDetails.aspx",
+              "RelativeDocumentMoniker": "SPC Phamacy\\PharmacistDetails.aspx",
+              "ToolTip": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\PharmacistDetails.aspx",
+              "RelativeToolTip": "SPC Phamacy\\PharmacistDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-23T13:37:51.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pharmacist Management.aspx",
+              "DocumentMoniker": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\Pharmacist Management.aspx",
+              "RelativeDocumentMoniker": "SPC Phamacy\\Pharmacist Management.aspx",
+              "ToolTip": "C:\\Users\\rosha\\Desktop\\SPCNEW\\SPC Phamacy\\SPC Phamacy\\Pharmacist Management.aspx",
+              "RelativeToolTip": "SPC Phamacy\\Pharmacist Management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-23T13:37:45.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

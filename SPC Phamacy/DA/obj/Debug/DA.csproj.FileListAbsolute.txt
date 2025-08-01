@@ -1,0 +1,6 @@
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\DA\bin\Debug\DA.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\DA\bin\Debug\DA.pdb
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\DA\obj\Debug\DA.csproj.AssemblyReference.cache
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\DA\obj\Debug\DA.csproj.CoreCompileInputs.cache
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\DA\obj\Debug\DA.dll
+C:\Users\rosha\Desktop\Sem 4\SOC\SPCNEW\SPC Phamacy\DA\obj\Debug\DA.pdb

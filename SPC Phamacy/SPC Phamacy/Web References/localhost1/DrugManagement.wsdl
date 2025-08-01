@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://tempuri.org/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="insertDrug">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="drugName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="price" type="s:decimal" />
+            <s:element minOccurs="0" maxOccurs="1" name="manufactureCompany" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="manufactureDate" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="expiryDate" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="insertDrugResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="insertDrugResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="findDrugByID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="drugID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="findDrugByIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="findDrugByIDResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="string" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="updateDrug">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="drugID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="drugName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="price" type="s:decimal" />
+            <s:element minOccurs="0" maxOccurs="1" name="manufactureCompany" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="manufactureDate" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="expiryDate" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="updateDrugResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="updateDrugResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="deleteDrug">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="deleteDrugResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="deleteDrugResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="insertDrugSoapIn">
+    <wsdl:part name="parameters" element="tns:insertDrug" />
+  </wsdl:message>
+  <wsdl:message name="insertDrugSoapOut">
+    <wsdl:part name="parameters" element="tns:insertDrugResponse" />
+  </wsdl:message>
+  <wsdl:message name="findDrugByIDSoapIn">
+    <wsdl:part name="parameters" element="tns:findDrugByID" />
+  </wsdl:message>
+  <wsdl:message name="findDrugByIDSoapOut">
+    <wsdl:part name="parameters" element="tns:findDrugByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="updateDrugSoapIn">
+    <wsdl:part name="parameters" element="tns:updateDrug" />
+  </wsdl:message>
+  <wsdl:message name="updateDrugSoapOut">
+    <wsdl:part name="parameters" element="tns:updateDrugResponse" />
+  </wsdl:message>
+  <wsdl:message name="deleteDrugSoapIn">
+    <wsdl:part name="parameters" element="tns:deleteDrug" />
+  </wsdl:message>
+  <wsdl:message name="deleteDrugSoapOut">
+    <wsdl:part name="parameters" element="tns:deleteDrugResponse" />
+  </wsdl:message>
+  <wsdl:portType name="DrugManagementSoap">
+    <wsdl:operation name="insertDrug">
+      <wsdl:input message="tns:insertDrugSoapIn" />
+      <wsdl:output message="tns:insertDrugSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="findDrugByID">
+      <wsdl:input message="tns:findDrugByIDSoapIn" />
+      <wsdl:output message="tns:findDrugByIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="updateDrug">
+      <wsdl:input message="tns:updateDrugSoapIn" />
+      <wsdl:output message="tns:updateDrugSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="deleteDrug">
+      <wsdl:input message="tns:deleteDrugSoapIn" />
+      <wsdl:output message="tns:deleteDrugSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="DrugManagementSoap" type="tns:DrugManagementSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="insertDrug">
+      <soap:operation soapAction="http://tempuri.org/insertDrug" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="findDrugByID">
+      <soap:operation soapAction="http://tempuri.org/findDrugByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="updateDrug">
+      <soap:operation soapAction="http://tempuri.org/updateDrug" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="deleteDrug">
+      <soap:operation soapAction="http://tempuri.org/deleteDrug" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="DrugManagementSoap12" type="tns:DrugManagementSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="insertDrug">
+      <soap12:operation soapAction="http://tempuri.org/insertDrug" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="findDrugByID">
+      <soap12:operation soapAction="http://tempuri.org/findDrugByID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="updateDrug">
+      <soap12:operation soapAction="http://tempuri.org/updateDrug" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="deleteDrug">
+      <soap12:operation soapAction="http://tempuri.org/deleteDrug" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="DrugManagement">
+    <wsdl:port name="DrugManagementSoap" binding="tns:DrugManagementSoap">
+      <soap:address location="https://localhost:44382/DrugManagement.asmx" />
+    </wsdl:port>
+    <wsdl:port name="DrugManagementSoap12" binding="tns:DrugManagementSoap12">
+      <soap12:address location="https://localhost:44382/DrugManagement.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
